@@ -1,6 +1,6 @@
 # Privacy Policy for Crossed My Mind
 
-**Last Updated: 2026-02-03**
+**Last Updated: 2026-02-04**
 
 Thank you for using Crossed My Mind. This privacy policy is here to help you understand how your data is handled.
 
